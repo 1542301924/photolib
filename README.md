@@ -1,6 +1,6 @@
 # PhotoLib
 
-PhotoLib 是一款面向 Windows 的本地图片管理软件（界面参考 macOS「照片」App）。**原图留在本地原目录，不强制移动或复制**；通过 SQLite 索引提供按时间浏览、逻辑相簿、文件夹、收藏、标签与本地离线人脸聚类。
+PhotoLib 是一款面向 Windows 的本地图片管理软件。**原图留在本地原目录，不强制移动或复制**；通过 SQLite 索引提供按时间浏览、逻辑相簿、文件夹、收藏、标签与本地离线人脸聚类。
 
 技术栈：Qt 6.8.3 (QML / Qt Quick) + C++17 (MinGW 13.1) + SQLite (WAL) + ONNX Runtime（SCRFD + ArcFace 离线模型内置）。
 
