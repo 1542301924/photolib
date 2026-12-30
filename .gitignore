@@ -1,0 +1,22 @@
+# Build & packaging outputs
+/build/
+/dist/
+/release/
+/qa_shots/
+
+# Portable runtime data (index, thumbnails, logs — never commit local photo libraries)
+/data/
+/Photos/
+
+# Local tooling & logs
+/.workbuddy/
+/.idea/
+/.vscode/
+/aqtinstall.log
+*.miora
+CMakeUserPresets.json
+*.user
+
+# Python
+__pycache__/
+*.pyc

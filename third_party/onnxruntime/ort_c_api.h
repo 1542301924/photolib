@@ -1,0 +1,51 @@
+#pragma once
+// MinGW wrapper around onnxruntime_c_api.h: neutralize MSVC SAL annotations.
+#include <specstrings.h>
+
+#undef _In_
+#undef _In_z_
+#undef _In_opt_
+#undef _In_opt_z_
+#undef _Out_
+#undef _Outptr_
+#undef _Out_opt_
+#undef _Inout_
+#undef _Inout_opt_
+#undef _Frees_ptr_opt_
+#undef _Ret_maybenull_
+#undef _Ret_notnull_
+#undef _Check_return_
+#undef _Outptr_result_maybenull_
+#undef _In_reads_
+#undef _Inout_updates_
+#undef _Out_writes_
+#undef _Inout_updates_all_
+#undef _Out_writes_bytes_all_
+#undef _Out_writes_all_
+#undef _Success_
+#undef _Outptr_result_buffer_maybenull_
+
+#define _In_
+#define _In_z_
+#define _In_opt_
+#define _In_opt_z_
+#define _Out_
+#define _Outptr_
+#define _Out_opt_
+#define _Inout_
+#define _Inout_opt_
+#define _Frees_ptr_opt_
+#define _Ret_maybenull_
+#define _Ret_notnull_
+#define _Check_return_
+#define _Outptr_result_maybenull_
+#define _In_reads_(X)
+#define _Inout_updates_(X)
+#define _Out_writes_(X)
+#define _Inout_updates_all_(X)
+#define _Out_writes_bytes_all_(X)
+#define _Out_writes_all_(X)
+#define _Success_(X)
+#define _Outptr_result_buffer_maybenull_(X)
+
+#include "onnxruntime_c_api.h"
